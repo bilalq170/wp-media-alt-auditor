@@ -1,0 +1,30 @@
+
+.wmaa-dashboard {
+    max-width: 1100px;
+    margin-top: 25px;
+}
+
+.wmaa-dashboard .wmaa-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.wmaa-dashboard h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #172554;
+}
+
+.wmaa-dashboard .wmaa-stat {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.wmaa-dashboard table {
+    border-radius: 8px;
+    overflow: hidden;
+}
